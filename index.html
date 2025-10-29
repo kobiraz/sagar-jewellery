@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arong Jewellery</title>
+  <link rel="shortcut icon" href="./arong-images/logo.png" type="image/x-icon" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin-bottom: 100px;
+      background-color: #fff;
+      color: #222;
+    }
+
+    /* Logo */
+    .arongLogo {
+      position: sticky;
+      top: 0;
+      background-color: #fff;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    #logo {
+      height: 70px;
+      width: 70px;
+      margin: 10px 0;
+    }
+
+    /* Top Banner */
+    .top-div img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+      max-height: 650px;
+    }
+
+    /* Category Section */
+    .category-container {
+      width: 100%;
+      max-width: 1400px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .heading-shop {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .heading-shop h1 {
+      font-weight: bold;
+      font-size: 1.8rem;
+    }
+
+    .category-one {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .one {
+      flex: 1 1 220px;
+      max-width: 350px;
+      text-align: center;
+    }
+
+    .one img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .one img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .one h4 {
+      margin-top: 10px;
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    .third-line {
+      border-bottom: 1.5px solid lightgray;
+      padding-bottom: 30px;
+    }
+
+    h1.trending {
+      text-align: center;
+      font-size: 2rem;
+      margin: 40px 0;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 992px) {
+      .one {
+        max-width: 45%;
+      }
+
+      .heading-shop h1 {
+        font-size: 1.6rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      #logo {
+        height: 55px;
+        width: 55px;
+      }
+
+      .top-div img {
+        max-height: 350px;
+      }
+
+      .one {
+        max-width: 100%;
+      }
+
+      .one h4 {
+        font-size: 1rem;
+      }
+
+      .heading-shop h1 {
+        font-size: 1.4rem;
+      }
+
+      h1.trending {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="arongLogo">
+    <img id="logo" src="./arong-images/logo.png" alt="Arong Logo" />
+  </div>
+
+  <div class="top-div">
+    <img src="./arong-images/top.png" alt="Top Banner" />
+  </div>
+
+  <!-- Shop by Category -->
+  <div class="category-container">
+    <div class="heading-shop">
+      <h1>SHOP BY CATEGORY</h1>
+    </div>
+
+    <div class="category-one">
+      <div class="one">
+        <a href="./earring.html">
+          <img src="./arong-images/1earrings.png" alt="Earrings" />
+        </a>
+        <h4>Earrings</h4>
+      </div>
+
+      <div class="one">
+        <img src="./arong-images/2necklace.png" alt="Necklaces" />
+        <h4>Necklaces</h4>
+      </div>
+
+      <div class="one">
+        <img src="./arong-images/3necklaceSet.png" alt="Necklace Sets" />
+        <h4>Necklace Sets</h4>
+      </div>
+
+      <div class="one">
+        <img src="./arong-images/4bracelets.png" alt="Bracelets" />
+        <h4>Bracelets & Bangles</h4>
+      </div>
+    </div>
+  </div>
+
+  <!-- Second Line -->
+  <div class="category-container">
+    <div class="category-one">
+      <div class="one">
+        <img src="./arong-images/5rings.png" alt="Rings" />
+        <h4>Rings</h4>
+      </div>
+
+      <div class="one">
+        <img src="./arong-images/6nosepins.png" alt="Nose Pins" />
+        <h4>Nose Pins</h4>
+      </div>
+
+      <div class="one">
+        <img src="./arong-images/7toeRings.png" alt="Toe Rings" />
+        <h4>Toe Rings</h4>
+      </div>
+
+      <div class="one">
+        <img src="./arong-images/8anklets.png" alt="Anklets" />
+        <h4>Anklets</h4>
+      </div>
+    </div>
+  </div>
+
+  <!-- Third Line -->
+  <div class="category-container third-line">
+    <div class="category-one">
+      <div class="one">
+        <img src="./arong-images/9lockets.png" alt="Lockets" />
+        <h4>Lockets & Pendants</h4>
+      </div>
+
+      <div class="one">
+        <img src="./arong-images/10HairAccesso.png" alt="Hair Accessories" />
+        <h4>Hair Accessories</h4>
+      </div>
+    </div>
+  </div>
+
+  <h1 class="trending">TRENDING</h1>
+</body>
+</html>
